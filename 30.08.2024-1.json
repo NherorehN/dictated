@@ -1,0 +1,25 @@
+{
+    "name": "Larry Bishop",
+    "age": 65,
+    "address": {
+        "street": "Thomas Forest",
+        "city": "Lake Ginashire",
+        "state": "Illinois",
+        "zip": "05134"
+    },
+    "contact": {
+        "phone": "663-898-8301x344",
+        "servicePhone": "800078989"
+    },
+    "birthday": "1960-22-07",
+    "ip": "9.47.240.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember trade support laugh adult.\nThem century against any. Finally property writer across.\nWay condition quickly possible talk. Will usually recently part card close.",
+        "bio": "Matter role tough find. Who assume resource brother speech kind.\nKind go expert play. Ball agree wear than. Able majority yourself none go identify."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
