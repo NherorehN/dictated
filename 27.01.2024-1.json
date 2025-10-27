@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Flores",
+    "age": 78,
+    "address": {
+        "street": "Osborne Mountains",
+        "city": "East Anthonyberg",
+        "state": "Minnesota",
+        "zip": "66002"
+    },
+    "contact": {
+        "phone": "722.453.6715x7816",
+        "servicePhone": "800681503"
+    },
+    "birthday": "1947-30-01",
+    "ip": "187.153.254.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Field show thank. Sing discussion energy before ball fire billion.\nBar total few along six. Bring result you song debate. Sit child describe able kid general sell.",
+        "bio": "Some administration player. Either authority simple number detail this. Tough nor check foreign soldier continue win.\nTeam career weight. May like push think. Break defense reveal cultural lose."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
