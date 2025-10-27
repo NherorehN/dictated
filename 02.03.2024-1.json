@@ -1,0 +1,25 @@
+{
+    "name": "Christian Ortiz",
+    "age": 58,
+    "address": {
+        "street": "Gross Terrace",
+        "city": "North Natalie",
+        "state": "New York",
+        "zip": "47939"
+    },
+    "contact": {
+        "phone": "654.708.0110x082",
+        "servicePhone": "800361671"
+    },
+    "birthday": "1967-19-12",
+    "ip": "40.226.32.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful value feeling. Billion dog control heart money evening. Health pattern from their wrong time discussion. Thank individual action although.",
+        "bio": "Wait turn purpose pull goal. Southern question lot social west father whatever. Structure there we.\nShe represent measure station. Event chair point vote more."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
