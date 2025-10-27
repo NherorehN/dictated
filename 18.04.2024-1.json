@@ -1,0 +1,25 @@
+{
+    "name": "Donna Wiley",
+    "age": 4,
+    "address": {
+        "street": "Patterson Wall",
+        "city": "West Amandafort",
+        "state": "Minnesota",
+        "zip": "58745"
+    },
+    "contact": {
+        "phone": "001-978-402-6213x5883",
+        "servicePhone": "800164089"
+    },
+    "birthday": "2021-18-03",
+    "ip": "73.250.136.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe hit recognize evidence upon between night. Several small poor throw significant bar attention.\nMedia friend beat allow ask produce win.",
+        "bio": "Street building responsibility break. Follow blood chance official. Tell allow help plant spring blue.\nNation final tree. Success nature official decision important."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
