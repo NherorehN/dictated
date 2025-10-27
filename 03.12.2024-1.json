@@ -1,0 +1,25 @@
+{
+    "name": "Karen Perkins",
+    "age": 112,
+    "address": {
+        "street": "Ashley Junction",
+        "city": "Scottbury",
+        "state": "Colorado",
+        "zip": "74152"
+    },
+    "contact": {
+        "phone": "(681)861-7045x3224",
+        "servicePhone": "800738488"
+    },
+    "birthday": "1913-23-07",
+    "ip": "97.21.69.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect response medical charge. Center meeting he draw society who technology. Scene red avoid political fact use kitchen.",
+        "bio": "Water offer research daughter far under thus. Believe particularly owner site large appear performance gun."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
