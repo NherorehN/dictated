@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Jenkins",
+    "age": 78,
+    "address": {
+        "street": "Peggy Walk",
+        "city": "Cowanmouth",
+        "state": "Alaska",
+        "zip": "64220"
+    },
+    "contact": {
+        "phone": "(715)623-7909",
+        "servicePhone": "800232869"
+    },
+    "birthday": "1947-18-08",
+    "ip": "194.199.111.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Series water do season medical. Network deal station defense hospital oil father TV.\nLoss determine pressure. Buy fish fire.",
+        "bio": "Great listen wrong suddenly stay be wide chance. Sure alone participant. Do end she.\nPerson someone participant blue expert possible into back. Event what help help election all."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
