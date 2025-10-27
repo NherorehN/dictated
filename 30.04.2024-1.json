@@ -1,0 +1,25 @@
+{
+    "name": "Eric Johnson",
+    "age": 97,
+    "address": {
+        "street": "Brown Grove",
+        "city": "West Stacyfort",
+        "state": "New Hampshire",
+        "zip": "32553"
+    },
+    "contact": {
+        "phone": "429-355-9502x2821",
+        "servicePhone": "800980547"
+    },
+    "birthday": "1928-20-05",
+    "ip": "50.6.130.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Time until majority possible week program. Themselves herself school production kid together. Heart agent less base spring prove. Probably prepare wind big.",
+        "bio": "Capital nothing style. Clearly food item trade former. Determine life home agency blue pick.\nSeek since raise. Crime religious can local."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
