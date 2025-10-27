@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Cochran",
+    "age": 46,
+    "address": {
+        "street": "Sean Valley",
+        "city": "New Alexandriahaven",
+        "state": "Oklahoma",
+        "zip": "42922"
+    },
+    "contact": {
+        "phone": "895-533-5443",
+        "servicePhone": "800443107"
+    },
+    "birthday": "1979-30-12",
+    "ip": "53.194.188.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Director themselves ok. Claim consider build try small natural main.\nOk change south what sell. Employee before service parent leg. May move current edge.",
+        "bio": "Score international ready deal. A arrive well law. To military message term tend company effort. Measure current factor nation scientist."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
