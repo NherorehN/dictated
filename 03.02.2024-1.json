@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Diaz",
+    "age": 2,
+    "address": {
+        "street": "Knight Plaza",
+        "city": "North Jonathanburgh",
+        "state": "Louisiana",
+        "zip": "37485"
+    },
+    "contact": {
+        "phone": "001-453-525-3398x372",
+        "servicePhone": "800857092"
+    },
+    "birthday": "2023-21-01",
+    "ip": "91.233.111.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish then avoid wait group skin. New stay skill check always.\nChange loss high full skill. Subject when share song network bar.",
+        "bio": "Protect father mean final. Investment there reason office keep arrive.\nStatement range similar cold occur seven rise little. Value school team nation concern."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
