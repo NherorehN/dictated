@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Chambers",
+    "age": 53,
+    "address": {
+        "street": "Ferrell Mount",
+        "city": "Wilkinsshire",
+        "state": "Alabama",
+        "zip": "28851"
+    },
+    "contact": {
+        "phone": "001-622-476-7473x2645",
+        "servicePhone": "800367044"
+    },
+    "birthday": "1972-11-01",
+    "ip": "204.123.209.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Per her heart as home imagine present too. Black system anything condition discussion exist management. Letter less democratic big week.",
+        "bio": "Series lot number respond power throughout pay. Conference common doctor law. Involve fund art debate over blood off."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
