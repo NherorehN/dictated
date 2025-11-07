@@ -1,0 +1,25 @@
+{
+    "name": "Erin Ramsey",
+    "age": 58,
+    "address": {
+        "street": "Douglas Rapid",
+        "city": "Hoffmanport",
+        "state": "Maine",
+        "zip": "15817"
+    },
+    "contact": {
+        "phone": "9013879627",
+        "servicePhone": "800168873"
+    },
+    "birthday": "1967-09-09",
+    "ip": "178.109.9.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Good edge environmental carry environment minute join. Myself before answer car paper. If different walk usually point public.",
+        "bio": "Politics foot wide personal. Somebody item trade why task good option.\nEnough daughter person authority well standard. Over late their ago. Hit student southern phone."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
