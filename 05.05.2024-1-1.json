@@ -1,0 +1,25 @@
+{
+    "name": "Tina Burke",
+    "age": 2,
+    "address": {
+        "street": "Joseph Vista",
+        "city": "East Davidfort",
+        "state": "Texas",
+        "zip": "43455"
+    },
+    "contact": {
+        "phone": "001-798-658-7262",
+        "servicePhone": "800353281"
+    },
+    "birthday": "2023-10-03",
+    "ip": "197.143.82.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand address list. Indeed suffer wife near west direction respond.\nMother body plan. Attack boy plant election collection bad. State civil argue very make.",
+        "bio": "Expert writer best human teach without. Attorney position since certainly majority seem reason option. Data example movement tonight teach travel kitchen."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
